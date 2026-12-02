@@ -1,0 +1,181 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f2e9d7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#161210" media="(prefers-color-scheme: dark)"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="manifest" href="/manifest.webmanifest"><script>
+      (function () {
+        function getCookie(name) {
+          var match = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+          return match ? decodeURIComponent(match[1]) : null;
+        }
+        try {
+          var saved = getCookie('cngov_theme') || localStorage.getItem('cngov-theme') || 'system';
+          var dark = saved === 'dark' || (saved !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+          var size = getCookie('cngov_size') || localStorage.getItem('cngov-reading-size');
+          if (size) document.documentElement.style.setProperty('--reading-size', size + 'px');
+        } catch (e) {}
+      })();
+    </script><title>一个清代农户的一年 · 背锅 · 千金散</title> <meta name="description" content="清代农户常被想象成自给自足的田园生活，但真实的一年由税期、收成、市场与家庭分工共同决定。本文跟随一个普通农户的年度循环，看赋税、货币与市场如何进入最基层的日常。"> <meta name="robots" content="index, follow, max-image-preview:large"> <link rel="canonical" href="https://injustice.cngov.org/qing-farmer-year/"> <link rel="alternate" hreflang="zh-CN" href="https://injustice.cngov.org/qing-farmer-year/"><link rel="alternate" hreflang="en-US" href="https://injustice.cngov.org/en/qing-farmer-year/"><link rel="alternate" hreflang="x-default" href="https://injustice.cngov.org/qing-farmer-year/"> <meta property="og:type" content="article"> <meta property="og:site_name" content="千金散 · 背锅"> <meta property="og:title" content="一个清代农户的一年 · 背锅 · 千金散"> <meta property="og:description" content="清代农户常被想象成自给自足的田园生活，但真实的一年由税期、收成、市场与家庭分工共同决定。本文跟随一个普通农户的年度循环，看赋税、货币与市场如何进入最基层的日常。"> <meta property="og:url" content="https://injustice.cngov.org/qing-farmer-year/"> <meta property="og:locale" content="zh_CN">  <meta name="twitter:card" content="summary_large_image"> <meta name="twitter:title" content="一个清代农户的一年 · 背锅 · 千金散"> <meta name="twitter:description" content="清代农户常被想象成自给自足的田园生活，但真实的一年由税期、收成、市场与家庭分工共同决定。本文跟随一个普通农户的年度循环，看赋税、货币与市场如何进入最基层的日常。">  <meta property="article:published_time" content="2026-12-02T00:00:00.000Z"> <meta property="article:modified_time" content="2026-12-02T00:00:00.000Z"> <meta name="generator" content="Astro"> <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"千金散 · 背锅","url":"https://injustice.cngov.org","inLanguage":"zh-CN"},{"@context":"https://schema.org","@type":"Article","headline":"一个清代农户的一年","description":"清代农户常被想象成自给自足的田园生活，但真实的一年由税期、收成、市场与家庭分工共同决定。本文跟随一个普通农户的年度循环，看赋税、货币与市场如何进入最基层的日常。","datePublished":"2026-12-02T00:00:00.000Z","dateModified":"2026-12-02T00:00:00.000Z","inLanguage":"zh-CN","author":{"@type":"Organization","name":"Qianjin San"},"publisher":{"@type":"Organization","name":"Qianjin San"}}]</script><link rel="stylesheet" href="/_astro/BaseLayout.DvvBNoWh.css"></head> <body> <a class="skip-link" href="#main">跳到正文</a> <header class="site-header" id="siteHeader"> <div class="header-inner"> <a class="brand" href="https://cngov.org/" aria-label="千金散，回主站"> <span class="brand-mark">千金散</span> <span class="brand-sub">Qianjin San</span> </a> <nav class="main-nav" aria-label="故事频道"> <a class="nav-link" href="https://throne.cngov.org/">龙椅</a><a class="nav-link" href="https://reform.cngov.org/">折腾</a><a class="nav-link" href="https://injustice.cngov.org/" aria-current="page">背锅</a><a class="nav-link" href="https://war.cngov.org/">开战</a><a class="nav-link" href="https://empire.cngov.org/">散场</a><a class="nav-link" href="https://power.cngov.org/">当官</a><a class="nav-link" href="https://people.cngov.org/">局中人</a><a class="nav-link" href="https://ideas.cngov.org/">说法</a><a class="nav-link" href="https://life.cngov.org/">过日子</a> </nav> <div class="header-actions"> <a class="icon-btn channels-btn" href="https://cngov.org/#channels" aria-label="全部频道"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg> </a> <a class="icon-btn" href="/search/" aria-label="搜索"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg> </a> <a class="icon-btn lang-btn" href="/en/qing-farmer-year/" hreflang="en" aria-label="Switch to English"> EN </a> <button class="icon-btn" type="button" id="themeToggle" aria-label="切换明暗"> <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg> <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" style="display:none"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"></path></svg> </button> </div> </div> </header> <script>
+  (function () {
+    const header = document.getElementById('siteHeader');
+    const toggle = document.getElementById('themeToggle');
+    const sun = toggle && toggle.querySelector('.icon-sun');
+    const moon = toggle && toggle.querySelector('.icon-moon');
+    const root = document.documentElement;
+
+    function paint() {
+      const dark = root.dataset.theme === 'dark';
+      if (sun) sun.style.display = dark ? 'none' : '';
+      if (moon) moon.style.display = dark ? '' : 'none';
+      if (toggle) toggle.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    }
+    paint();
+
+    if (toggle) {
+      toggle.addEventListener('click', function () {
+        const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        root.dataset.theme = next;
+        try {
+          localStorage.setItem('cngov-theme', next);
+          var domain = location.hostname.endsWith('cngov.org') ? '; domain=.cngov.org' : '';
+          document.cookie = 'cngov_theme=' + next + '; path=/; max-age=31536000; SameSite=Lax' + domain;
+        } catch (e) {}
+        paint();
+      });
+    }
+
+    let ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () {
+        if (header) header.classList.toggle('is-scrolled', window.scrollY > 24);
+        ticking = false;
+      });
+    }, { passive: true });
+  })();
+</script> <main id="main">  <div class="progress" id="readingProgress"></div> <article class="article"> <div class="narrow"> <header class="article-head"> <div class="crumbs"> <a href="https://injustice.cngov.org/">背锅</a> <span>/</span> <span>WC-155</span> <span>/</span> <span>china</span> <span>/</span><span>清</span> </div> <h1 class="article-title">一个清代农户的一年</h1> <p class="article-hook">种地不是只看天，还要看税单和银价。</p> <div class="article-meta"> <span class="tag">背锅</span> <span>2026 年 12 月 2 日</span> <span>约 9 分钟</span> <span>5 条来源</span> </div> </header>  <div class="prose"> <h2 id="开场">开场</h2>
+<p>“日出而作，日落而息”“自给自足”，这些词构成了人们对古代农户的默认想象。但真实的一年，远不是纯粹跟着节气走。</p>
+<p>异常点在于：农户生产的粮食，有很大一部分并不由自己消费。它要变成税，要换成钱，要应付婚丧与借贷。换句话说，田地里的收成从一开始就被外部力量牵着——朝廷的税期、市场的粮价、银钱的比价。农户看似离市场很远，实际每年都要与市场打几次交道。</p>
+<h2 id="那天">那天</h2>
+<p>跟着时间走一遍。</p>
+<p><strong>春耕。</strong> 种子、耕牛与劳动力决定一年的起点。缺牛少种的人家，往往要借入，债务从春天就开始累积。</p>
+<p><strong>夏秋之间。</strong> 田间管理靠家庭劳动力，男女分工各有侧重。除粮食外，纺织与副业收入是许多家庭的重要补充，所谓“男耕女织”是生计结构，不只是道德理想。</p>
+<p><strong>收获与交税。</strong> 粮食下来了，首先要面对的是赋税。交粮还是折银、什么时候交、折率如何，直接决定要留下多少。为了换银，农户可能必须在价格不利时卖粮。</p>
+<p><strong>市场与债务。</strong> 日常所需如盐、布、农具，多靠交换获得。青黄不接时借粮借钱，秋后偿还，利息与价格波动能把一个家庭慢慢拖入困境。</p>
+<p><strong>冬闲不闲。</strong> 冬季要修缮农具、清算债务，为来年的种子与口粮做安排。所谓农闲，往往只是换了形式的劳动：田里的事少了，账上的事却多起来。</p>
+<p>一年走下来，农户的核心任务不是最大化产出，而是在税期、价格波动与家庭开销之间，勉强维持平衡。</p>
+<h2 id="你可能以为">你可能以为</h2>
+<p>第一种直觉是<strong>农户自给自足，与市场无关</strong>。实际上，纳税、买盐、卖余粮都要求进入交换。越是折银纳税，对市场的依赖越深。</p>
+<p>第二种直觉是<strong>丰年就能安稳</strong>。粮价在丰收时可能反而下跌，卖粮换银的收入不升反降。丰年不等于现金宽裕。</p>
+<p>第三种直觉是<strong>家庭内部是和谐共同体</strong>。家庭既有协作也有权力关系，谁决定卖粮、谁承担劳作、谁掌握现金，都影响每个人的处境。</p>
+<h2 id="往上翻">往上翻</h2>
+<p>从材料看，农户的一年有几层结构。</p>
+<p><strong>税期决定节奏。</strong> 纳税时点像一道硬约束，逼着家庭在特定时间变现粮食。市场价格不与税期商量，农户常常处于被动。</p>
+<p><strong>货币进入乡村。</strong> 折银纳税让农户必须接触银钱。银贵钱贱时，名义不变的税，实际负担会悄悄加重。</p>
+<p><strong>副业是缓冲。</strong> 纺织、采集与短工收入，填补粮食收入的缺口。许多家庭的生存，靠的是多种经营的细小累加。</p>
+<p><strong>借贷是双刃剑。</strong> 借入能渡过难关，利息却可能成为长期负担。债务关系把农户与市场更紧地绑在一起。</p>
+<p><strong>风险由家庭承担。</strong> 天灾、疾病与价格波动，国家很少直接兜底。缓冲主要靠家庭、邻里与宗族，能力有限。一次歉收就足以耗尽积攒，而下一轮播种仍需本钱，这也是借贷年年延续的原因。</p>
+<table>
+<thead>
+<tr>
+<th>时段</th>
+<th>主要任务</th>
+<th>背后约束</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>春耕</td>
+<td>备种备牛</td>
+<td>债务从生产前开始</td>
+</tr>
+<tr>
+<td>夏秋</td>
+<td>田间管理</td>
+<td>家庭劳动力分工</td>
+</tr>
+<tr>
+<td>收获</td>
+<td>交税变现</td>
+<td>税期与粮价错位</td>
+</tr>
+<tr>
+<td>日常</td>
+<td>买盐买布</td>
+<td>市场依赖不可免</td>
+</tr>
+<tr>
+<td>冬季</td>
+<td>还债修缮</td>
+<td>为下一轮循环准备</td>
+</tr>
+</tbody>
+</table>
+<p>这张表说明，农户的一年不是自然节拍，而是自然节律与制度时点叠加的结果。</p>
+<h2 id="原来如此">原来如此</h2>
+<p><strong>最基层的日常，恰恰是宏观制度落地的地方。</strong></p>
+<p>税收、货币与市场，听起来都很大，但它们真正的作用方式，是进入一个家庭决定何时卖粮、借不借钱、让谁纺织。宏观结构不是在远处运行，而是在每顿饭、每笔债里被具体经历。</p>
+<p>因此，理解清代经济，不能只看田赋总额与白银流入，还要看一个农户如何在税单与银价之间安排自己的一年。</p>
+<h2 id="可是">可是</h2>
+<p>一个争议是农户负担的实际程度。不同时期、不同地区差异很大，用单一结论概括清代乡村并不可靠。赋税轻重还要扣除政府提供的治安、水利与赈济，不能只看交出多少。</p>
+<p>另一个争议是市场介入的评价。市场进入乡村，既带来机会也带来风险。把它讲成完全的破坏或完全的进步，都过于简单。</p>
+<p>还有史料问题。农户自己留下的文字极少，我们主要通过官府文书、地方志与后世调查重建他们的生活，其中难免有外来视角的偏差。</p>
+<h2 id="后来">后来</h2>
+<p>一个清代农户的一年，是自然节律与制度时点相互叠加的一年。</p>
+<p>他不是活在田园诗里，而是活在税期、银价、粮价与债务构成的网络中。宏大叙事里的“康乾盛世”，落到这个层面，就是一个家庭能不能在交完税后，还留下足够过冬的粮食。</p>
+<h2 id="且听下回">且听下回</h2>
+<ul>
+<li>《一个汉代农户的一年》</li>
+<li>《为什么盛世也有流民？》</li>
+<li>《清代人口为何激增？》</li>
+</ul> </div> <details class="evidence"> <summary>证据抽屉（展开看来源）</summary> <div class="evidence-body"> <ul> <li>《清史稿·食货志》</li><li>《清会典》</li><li>清代乡村生计与农户经济研究（版本与页码待编辑核验，不作为独立来源）</li><li>清代地方志与农业生产研究（版本与页码待编辑核验，不作为独立来源）</li><li>清代赋役与农民负担研究论著（具体版本见资料包）</li> </ul> <p class="note"> 来源是写作线索，不等于逐字引用。涉及争议处已在「可是」一节并列不同说法；引文与数字以原书为准。 </p> </div> </details> <section class="related"> <h2>相关故事</h2> <div class="related-list"> <a class="related-card" href="https://war.cngov.org/qing-frontier-grain-supply/"> <span class="related-id">WC-176</span> <span> <span class="related-title" style="display:block">清代边关的军粮从哪里来？</span> <span class="related-reason" style="display:block">同写「清代」：《一个清代农户的一年》看到的是种地不是只看天，还要看税单和银价；《清代边关的军粮从哪里来？》把它推到另一面：军队走到哪里，粮草的账本就得跟到哪里。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">开战</span> </a><a class="related-card" href="https://empire.cngov.org/qing-frontier-management/"> <span class="related-id">WC-255</span> <span> <span class="related-title" style="display:block">清代如何管理边疆？</span> <span class="related-reason" style="display:block">同写「清代」：《一个清代农户的一年》看到的是种地不是只看天，还要看税单和银价；《清代如何管理边疆？》把它推到另一面：边疆不是被统一掉的，而是被几套不同的办法拼起来的。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">散场</span> </a><a class="related-card" href="https://empire.cngov.org/qing-population-growth/"> <span class="related-id">WC-257</span> <span> <span class="related-title" style="display:block">清代人口为何激增？</span> <span class="related-reason" style="display:block">同写「清代」：《一个清代农户的一年》看到的是种地不是只看天，还要看税单和银价；《清代人口为何激增？》把它推到另一面：人多到底是国力的证明，还是压力的开头。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">散场</span> </a> </div> </section> <p class="correction"> 故事讲错了？ <a href="mailto:hello@cngov.org?subject=%5BWC-155%5D%20%E7%BA%A0%E9%94%99">告诉我们</a>
+· WC-155 </p> </div> </article>   </main> <footer class="site-footer"> <div class="container"> <div class="footer-top"> <div class="footer-brand"> <span class="brand-mark">千金散</span> <p> 千金散尽还复来。一个说书人的档案馆：人怎么拿到权力，又怎么失去它。 </p> </div> <div class="footer-cols"> <div class="footer-col"> <h3>九个频道</h3> <a href="https://throne.cngov.org/">龙椅</a><a href="https://reform.cngov.org/">折腾</a><a href="https://injustice.cngov.org/">背锅</a><a href="https://war.cngov.org/">开战</a><a href="https://empire.cngov.org/">散场</a><a href="https://power.cngov.org/">当官</a><a href="https://people.cngov.org/">局中人</a><a href="https://ideas.cngov.org/">说法</a><a href="https://life.cngov.org/">过日子</a> </div> <div class="footer-col"> <h3>本站</h3> <a href="https://cngov.org/">主站</a> <a href="https://cngov.org/#channels">频道地图</a> <a href="/search/">搜索</a> <a href="/me/">我的设置</a> <a href="/about/">关于</a> <a href="https://images.cngov.org/">图片站</a> </div> </div> </div> <div class="footer-bottom"> <span>© 2026 千金散 · 独立非政府网站，与任何政府机构无关。</span> <span>图片来源、授权与 AI 提示词在图片站公开可查。</span> </div> </div> </footer> <nav class="bottom-nav" aria-label="主要导航"> <a class="bottom-item" href="https://cngov.org/"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg> <span>今日</span> </a> <a class="bottom-item" href="https://cngov.org/#channels"> <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect></svg> <span>频道</span> </a> <a class="bottom-item" href="/search/"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg> <span>搜索</span> </a> <a class="bottom-item" href="https://cngov.org/#following"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"></path></svg> <span>在追</span> </a> <a class="bottom-item" href="/me/"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"></path></svg> <span>我的</span> </a> </nav> <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('/sw.js').catch(function () {});
+        });
+      }
+    </script> <script>(function(){const storyId = "WC-155";
+const storyTitle = "一个清代农户的一年";
+const storyUrl = "https://injustice.cngov.org/qing-farmer-year/";
+const storyTheme = "injustice";
+const storySlug = "qing-farmer-year";
+const storyLang = "zh";
+const storyThemeLabel = "背锅";
+
+  (function () {
+    var bar = document.getElementById('readingProgress');
+    function update() {
+      var el = document.documentElement;
+      var max = el.scrollHeight - el.clientHeight;
+      if (bar) bar.style.width = (max > 0 ? (el.scrollTop / max) * 100 : 0) + '%';
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+
+    try {
+      var items = JSON.parse(localStorage.getItem('cngov-following') || '[]');
+      items = items.filter(function (item) { return item.id !== storyId; });
+      items.unshift({
+        id: storyId,
+        title: storyTitle,
+        url: storyUrl,
+        theme: storyTheme,
+        themeLabel: storyThemeLabel,
+        readAt: new Date().toISOString().slice(0, 10),
+      });
+      localStorage.setItem('cngov-following', JSON.stringify(items.slice(0, 20)));
+    } catch (e) {}
+
+    try {
+      function getCookie(name) {
+        var match = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+        return match ? decodeURIComponent(match[1]) : null;
+      }
+      var trail = [];
+      try { trail = JSON.parse(getCookie('cngov_following') || '[]'); } catch (e) {}
+      trail = trail.filter(function (item) { return item.id !== storyId; });
+      trail.unshift({ id: storyId, theme: storyTheme, slug: storySlug, lang: storyLang, t: Date.now() });
+      var domain = location.hostname.endsWith('cngov.org') ? '; domain=.cngov.org' : '';
+      document.cookie = 'cngov_following=' + encodeURIComponent(JSON.stringify(trail.slice(0, 20))) + '; path=/; max-age=31536000; SameSite=Lax' + domain;
+    } catch (e) {}
+  })();
+})();</script> </body> </html>

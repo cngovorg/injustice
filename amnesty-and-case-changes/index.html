@@ -1,0 +1,129 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f2e9d7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#161210" media="(prefers-color-scheme: dark)"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="manifest" href="/manifest.webmanifest"><script>
+      (function () {
+        function getCookie(name) {
+          var match = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+          return match ? decodeURIComponent(match[1]) : null;
+        }
+        try {
+          var saved = getCookie('cngov_theme') || localStorage.getItem('cngov-theme') || 'system';
+          var dark = saved === 'dark' || (saved !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+          var size = getCookie('cngov_size') || localStorage.getItem('cngov-reading-size');
+          if (size) document.documentElement.style.setProperty('--reading-size', size + 'px');
+        } catch (e) {}
+      })();
+    </script><title>一个「赦」字如何改变案件？ · 背锅 · 千金散</title> <meta name="description" content="赦令一到，在押案件会被重新处理：有人获释，有人减罪，有人仍被排除。隋唐司法中的赦书与《唐律疏议》，显示这个字如何把皇权直接接入个案，同时又以明确的边界约束例外；例外如何被写进程序，才是读懂它的关键。"> <meta name="robots" content="index, follow, max-image-preview:large"> <link rel="canonical" href="https://injustice.cngov.org/amnesty-and-case-changes/"> <link rel="alternate" hreflang="zh-CN" href="https://injustice.cngov.org/amnesty-and-case-changes/"><link rel="alternate" hreflang="en-US" href="https://injustice.cngov.org/en/amnesty-and-case-changes/"><link rel="alternate" hreflang="x-default" href="https://injustice.cngov.org/amnesty-and-case-changes/"> <meta property="og:type" content="article"> <meta property="og:site_name" content="千金散 · 背锅"> <meta property="og:title" content="一个「赦」字如何改变案件？ · 背锅 · 千金散"> <meta property="og:description" content="赦令一到，在押案件会被重新处理：有人获释，有人减罪，有人仍被排除。隋唐司法中的赦书与《唐律疏议》，显示这个字如何把皇权直接接入个案，同时又以明确的边界约束例外；例外如何被写进程序，才是读懂它的关键。"> <meta property="og:url" content="https://injustice.cngov.org/amnesty-and-case-changes/"> <meta property="og:locale" content="zh_CN">  <meta name="twitter:card" content="summary_large_image"> <meta name="twitter:title" content="一个「赦」字如何改变案件？ · 背锅 · 千金散"> <meta name="twitter:description" content="赦令一到，在押案件会被重新处理：有人获释，有人减罪，有人仍被排除。隋唐司法中的赦书与《唐律疏议》，显示这个字如何把皇权直接接入个案，同时又以明确的边界约束例外；例外如何被写进程序，才是读懂它的关键。">  <meta property="article:published_time" content="2026-12-02T00:00:00.000Z"> <meta property="article:modified_time" content="2026-12-02T00:00:00.000Z"> <meta name="generator" content="Astro"> <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"千金散 · 背锅","url":"https://injustice.cngov.org","inLanguage":"zh-CN"},{"@context":"https://schema.org","@type":"Article","headline":"一个「赦」字如何改变案件？","description":"赦令一到，在押案件会被重新处理：有人获释，有人减罪，有人仍被排除。隋唐司法中的赦书与《唐律疏议》，显示这个字如何把皇权直接接入个案，同时又以明确的边界约束例外；例外如何被写进程序，才是读懂它的关键。","datePublished":"2026-12-02T00:00:00.000Z","dateModified":"2026-12-02T00:00:00.000Z","inLanguage":"zh-CN","author":{"@type":"Organization","name":"Qianjin San"},"publisher":{"@type":"Organization","name":"Qianjin San"}}]</script><link rel="stylesheet" href="/_astro/BaseLayout.DvvBNoWh.css"></head> <body> <a class="skip-link" href="#main">跳到正文</a> <header class="site-header" id="siteHeader"> <div class="header-inner"> <a class="brand" href="https://cngov.org/" aria-label="千金散，回主站"> <span class="brand-mark">千金散</span> <span class="brand-sub">Qianjin San</span> </a> <nav class="main-nav" aria-label="故事频道"> <a class="nav-link" href="https://throne.cngov.org/">龙椅</a><a class="nav-link" href="https://reform.cngov.org/">折腾</a><a class="nav-link" href="https://injustice.cngov.org/" aria-current="page">背锅</a><a class="nav-link" href="https://war.cngov.org/">开战</a><a class="nav-link" href="https://empire.cngov.org/">散场</a><a class="nav-link" href="https://power.cngov.org/">当官</a><a class="nav-link" href="https://people.cngov.org/">局中人</a><a class="nav-link" href="https://ideas.cngov.org/">说法</a><a class="nav-link" href="https://life.cngov.org/">过日子</a> </nav> <div class="header-actions"> <a class="icon-btn channels-btn" href="https://cngov.org/#channels" aria-label="全部频道"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg> </a> <a class="icon-btn" href="/search/" aria-label="搜索"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg> </a> <a class="icon-btn lang-btn" href="/en/amnesty-and-case-changes/" hreflang="en" aria-label="Switch to English"> EN </a> <button class="icon-btn" type="button" id="themeToggle" aria-label="切换明暗"> <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg> <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" style="display:none"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"></path></svg> </button> </div> </div> </header> <script>
+  (function () {
+    const header = document.getElementById('siteHeader');
+    const toggle = document.getElementById('themeToggle');
+    const sun = toggle && toggle.querySelector('.icon-sun');
+    const moon = toggle && toggle.querySelector('.icon-moon');
+    const root = document.documentElement;
+
+    function paint() {
+      const dark = root.dataset.theme === 'dark';
+      if (sun) sun.style.display = dark ? 'none' : '';
+      if (moon) moon.style.display = dark ? '' : 'none';
+      if (toggle) toggle.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    }
+    paint();
+
+    if (toggle) {
+      toggle.addEventListener('click', function () {
+        const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        root.dataset.theme = next;
+        try {
+          localStorage.setItem('cngov-theme', next);
+          var domain = location.hostname.endsWith('cngov.org') ? '; domain=.cngov.org' : '';
+          document.cookie = 'cngov_theme=' + next + '; path=/; max-age=31536000; SameSite=Lax' + domain;
+        } catch (e) {}
+        paint();
+      });
+    }
+
+    let ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () {
+        if (header) header.classList.toggle('is-scrolled', window.scrollY > 24);
+        ticking = false;
+      });
+    }, { passive: true });
+  })();
+</script> <main id="main">  <div class="progress" id="readingProgress"></div> <article class="article"> <div class="narrow"> <header class="article-head"> <div class="crumbs"> <a href="https://injustice.cngov.org/">背锅</a> <span>/</span> <span>WC-140</span> <span>/</span> <span>china</span> <span>/</span><span>隋唐</span> </div> <h1 class="article-title">一个「赦」字如何改变案件？</h1> <p class="article-hook">一个字下来，案子就要重算。</p> <div class="article-meta"> <span class="tag">背锅</span> <span>2026 年 12 月 2 日</span> <span>约 7 分钟</span> <span>4 条来源</span> </div> </header>  <div class="prose"> <h2 id="开场">开场</h2>
+<p>某县，腊月。一匹快马从驿道冲进县城，马上的人喊：赦书到了。狱吏打开牢门，把囚犯一个个叫到院子里，对照名单。有人当场跪下，有人不敢相信。一个「赦」字，让几十个案子同时重算。</p>
+<h2 id="那天">那天</h2>
+<p>中国古代有「大赦」制度。新皇登基、改元、立太子、灾异、战争胜利，都可能大赦。赦令由中央下达到州县，州县对照名单释放、减刑、免罪。可「赦」不是无条件的，十恶、贪赃、杀人等重罪，常在例外之列。</p>
+<h2 id="你可能以为">你可能以为</h2>
+<p>可很多人以为，赦就是无条件放人，皇帝一句话，所有囚犯都回家。</p>
+<h2 id="往上翻">往上翻</h2>
+<p>赦字的核心是免除或减轻罪责。在隋唐司法语境里，它不是泛泛的宽容，而是一项有法律效力的决定。赦书一旦颁下，官府必须据此重新核对在押与未结的案件：哪些人可以释放，哪些人减等，哪些罪不在赦免之列。</p>
+<p>因此，赦更像一道覆盖全部案件的复核指令。它用一个字启动整个司法系统的重新计算。因此，赦的关键不在字面上的宽厚，而在执行环节：赦书写明范围，官府据此核对案卷，逐人逐罪作出处置。没有这一步，赦只是一纸空文。</p>
+<p>赦首先体现皇权对司法的最终裁量。法律由官府执行，而赦令来自最高权力，可以在个案层面改变法律的结果。这使司法体系既有稳定的规则，又保留了最高层的调节空间。</p>
+<p>赦也是一种治理工具。灾荒或动荡之后，释放部分囚犯、减轻惩罚，可以缓解社会压力，宣示新的政治开端。但它不是无条件的仁慈：适用边界被严格划定，严重犯罪常被排除在外。排除条款同样重要：它划出不可赦免的边界，说明皇权的裁量并非漫无边际。律令与赦令因此不是对立的两极，而是相互限定的两套规则。</p>
+<p>隋唐时期赦免制度趋于规范，赦书的格式、适用范围与执行程序都有可循之规。律令体系成熟之后，赦与律的关系也更清晰：律是常态，赦是例外，例外必须以文书形式明确。</p>
+<p>后世沿用赦免，但名目和范围不断变化。有的赦针对特定地区或特定罪名，有的赦只减刑不释放。变化的方向，是让例外也被纳入可操作的制度框架。讨论赦时还应区分名目：大赦、特赦与针对特定地区的宽免，适用对象和后果各不相同。把它们统称为皇恩，会丢掉制度差异。</p>
+<p>赦令的执行还留下一个值得追问的问题：谁来判断某罪是否在赦免范围内。地方官需要对照律令与赦书条文，遇到疑难还要上报，这一过程本身就会产生新的档案，敦煌、吐鲁番文书中的司法材料，让我们得以窥见基层如何援引条文处理具体案件。另一个变化是赦的理由：早期多与灾异、庆典相关，后世也用于政治安抚或财政考虑，说明赦在治理工具箱中的位置不断调整。无论理由如何，赦都必须落到文书与程序上：宣读、登记、释放或减等、归档，每一步都要留下记录。一个字之所以能改变案件，正因为它被写进了可执行的程序；研究赦免因此不能只统计次数，还要看它实际改变了多少人的处境。</p>
+<h2 id="原来如此">原来如此</h2>
+<p>把赦理解为皇帝一时心软，会低估它的制度性。赦令要有文书，要有适用范围，要由官府逐案执行。它不是法律之外随意的恩惠，而是法律体系内部预设的例外通道。</p>
+<p>读懂一个赦字，关键是看它写进了什么文书、排除了哪些罪、由谁执行。个案的命运因此被改变，而改变它的，是一套相当精密的制度安排。一个字改变的不仅是刑罚的轻重，也改变了国家对例外如何处理、如何留痕、如何防止滥用的方式。这正是赦字值得被当作制度关键词来读的原因。</p>
+<h2 id="可是">可是</h2>
+<p>可赦令到了地方，要经过一轮重新核对：罪名是否在赦内、刑期是否已执行、有没有受害人上告。赦免的是刑，不是事实；案子还在档案里，只是不再执行。对受害者来说，赦令可能意味着正义被政治需要打断。</p>
+<h2 id="后来">后来</h2>
+<p>赦常见于国家庆典、灾异之后或新君即位等场合。赦书到达地方后，官府要清查狱囚，登记罪名与刑期，按赦令规定的范围处理。唐代的录囚、虑囚制度，与赦令配合，构成对在押案件的定期检视。</p>
+<p>《唐律疏议》对赦免的适用范围有专门规定，哪些行为可以遇赦减免，哪些属于严重犯罪不得赦免，都要依法判断。敦煌、吐鲁番出土文书中的司法材料，让我们能看到律令在基层被援引和执行的痕迹。赦令的传达本身也是一项行政任务：从中央发出到地方执行需要时间，期间新发生的案件是否适用，往往成为需要解释的问题。</p>
+<h2 id="且听下回">且听下回</h2>
+<p>下一个故事，换一个「被叙事选中」的物件：一件器物，如何进入国家叙事？→《一件器物如何进入国家叙事？》</p> </div> <details class="evidence"> <summary>证据抽屉（展开看来源）</summary> <div class="evidence-body"> <ul> <li>《唐律疏议》</li><li>《旧唐书·刑法志》</li><li>唐代赦书与敦煌吐鲁番出土文书中的司法材料</li><li>隋唐赦免制度与司法实践研究著作（版本与页码待编辑核验，不作为独立来源）</li> </ul> <p class="note"> 来源是写作线索，不等于逐字引用。涉及争议处已在「可是」一节并列不同说法；引文与数字以原书为准。 </p> </div> </details> <section class="related"> <h2>相关故事</h2> <div class="related-list"> <a class="related-card" href="https://reform.cngov.org/tang-law-in-daily-life/"> <span class="related-id">WC-119</span> <span> <span class="related-title" style="display:block">唐律如何进入日常？</span> <span class="related-reason" style="display:block">同写「司法」：《一个「赦」字如何改变案件？》看到的是一个字下来，案子就要重算；《唐律如何进入日常？》把它推到另一面：法典的力量，在于它被怎样使用。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">折腾</span> </a><a class="related-card" href="https://empire.cngov.org/an-lushan-fiscal-shift/"> <span class="related-id">WC-246</span> <span> <span class="related-title" style="display:block">安史之乱如何改变财政？</span> <span class="related-reason" style="display:block">同写「隋唐」：《一个「赦」字如何改变案件？》看到的是一个字下来，案子就要重算；《安史之乱如何改变财政？》把它推到另一面：一场叛乱之后，国家学会了换一种方式收钱。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">散场</span> </a><a class="related-card" href="https://empire.cngov.org/tang-frontier-management/"> <span class="related-id">WC-247</span> <span> <span class="related-title" style="display:block">唐朝如何管理边疆？</span> <span class="related-reason" style="display:block">同写「隋唐」：《一个「赦」字如何改变案件？》看到的是一个字下来，案子就要重算；《唐朝如何管理边疆？》把它推到另一面：边疆不是一条线，而是一套不断谈判的关系。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">散场</span> </a> </div> </section> <p class="correction"> 故事讲错了？ <a href="mailto:hello@cngov.org?subject=%5BWC-140%5D%20%E7%BA%A0%E9%94%99">告诉我们</a>
+· WC-140 </p> </div> </article>   </main> <footer class="site-footer"> <div class="container"> <div class="footer-top"> <div class="footer-brand"> <span class="brand-mark">千金散</span> <p> 千金散尽还复来。一个说书人的档案馆：人怎么拿到权力，又怎么失去它。 </p> </div> <div class="footer-cols"> <div class="footer-col"> <h3>九个频道</h3> <a href="https://throne.cngov.org/">龙椅</a><a href="https://reform.cngov.org/">折腾</a><a href="https://injustice.cngov.org/">背锅</a><a href="https://war.cngov.org/">开战</a><a href="https://empire.cngov.org/">散场</a><a href="https://power.cngov.org/">当官</a><a href="https://people.cngov.org/">局中人</a><a href="https://ideas.cngov.org/">说法</a><a href="https://life.cngov.org/">过日子</a> </div> <div class="footer-col"> <h3>本站</h3> <a href="https://cngov.org/">主站</a> <a href="https://cngov.org/#channels">频道地图</a> <a href="/search/">搜索</a> <a href="/me/">我的设置</a> <a href="/about/">关于</a> <a href="https://images.cngov.org/">图片站</a> </div> </div> </div> <div class="footer-bottom"> <span>© 2026 千金散 · 独立非政府网站，与任何政府机构无关。</span> <span>图片来源、授权与 AI 提示词在图片站公开可查。</span> </div> </div> </footer> <nav class="bottom-nav" aria-label="主要导航"> <a class="bottom-item" href="https://cngov.org/"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg> <span>今日</span> </a> <a class="bottom-item" href="https://cngov.org/#channels"> <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect></svg> <span>频道</span> </a> <a class="bottom-item" href="/search/"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg> <span>搜索</span> </a> <a class="bottom-item" href="https://cngov.org/#following"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"></path></svg> <span>在追</span> </a> <a class="bottom-item" href="/me/"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"></path></svg> <span>我的</span> </a> </nav> <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('/sw.js').catch(function () {});
+        });
+      }
+    </script> <script>(function(){const storyId = "WC-140";
+const storyTitle = "一个「赦」字如何改变案件？";
+const storyUrl = "https://injustice.cngov.org/amnesty-and-case-changes/";
+const storyTheme = "injustice";
+const storySlug = "amnesty-and-case-changes";
+const storyLang = "zh";
+const storyThemeLabel = "背锅";
+
+  (function () {
+    var bar = document.getElementById('readingProgress');
+    function update() {
+      var el = document.documentElement;
+      var max = el.scrollHeight - el.clientHeight;
+      if (bar) bar.style.width = (max > 0 ? (el.scrollTop / max) * 100 : 0) + '%';
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+
+    try {
+      var items = JSON.parse(localStorage.getItem('cngov-following') || '[]');
+      items = items.filter(function (item) { return item.id !== storyId; });
+      items.unshift({
+        id: storyId,
+        title: storyTitle,
+        url: storyUrl,
+        theme: storyTheme,
+        themeLabel: storyThemeLabel,
+        readAt: new Date().toISOString().slice(0, 10),
+      });
+      localStorage.setItem('cngov-following', JSON.stringify(items.slice(0, 20)));
+    } catch (e) {}
+
+    try {
+      function getCookie(name) {
+        var match = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+        return match ? decodeURIComponent(match[1]) : null;
+      }
+      var trail = [];
+      try { trail = JSON.parse(getCookie('cngov_following') || '[]'); } catch (e) {}
+      trail = trail.filter(function (item) { return item.id !== storyId; });
+      trail.unshift({ id: storyId, theme: storyTheme, slug: storySlug, lang: storyLang, t: Date.now() });
+      var domain = location.hostname.endsWith('cngov.org') ? '; domain=.cngov.org' : '';
+      document.cookie = 'cngov_following=' + encodeURIComponent(JSON.stringify(trail.slice(0, 20))) + '; path=/; max-age=31536000; SameSite=Lax' + domain;
+    } catch (e) {}
+  })();
+})();</script> </body> </html>
